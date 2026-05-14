@@ -1,0 +1,577 @@
+{
+  "menuCategories": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "icon": "GridViewIcon",
+      "submenus": [
+        {
+          "title": "Project By Status",
+          "icon": "AssessmentIcon",
+          "route": "PROJECT_BY_STATUS_DASHBOARD"
+        },
+        {
+          "title": "Project By Sector",
+          "icon": "CategoryIcon",
+          "route": "PROJECT_BY_SECTOR_DASHBOARD"
+        },
+        {
+          "title": "Finance Dashboard",
+          "icon": "AttachMoneyIcon",
+          "route": "FINANCE_DASHBOARD"
+        },
+        {
+          "title": "Jobs & Impact",
+          "icon": "WorkIcon",
+          "route": "JOBS_DASHBOARD"
+        },
+        {
+          "title": "Summary Statistics",
+          "icon": "AnalyticsIcon",
+          "route": "SYSTEM_DASHBOARD"
+        },
+        {
+          "title": "Regional Breakdown Dashboard",
+          "icon": "PublicIcon",
+          "route": "REGIONAL_REPORTING"
+        },
+        {
+          "title": "GIS Dashboard",
+          "icon": "MapIcon",
+          "route": "GIS_DASHBOARD"
+        },
+        {
+          "title": "Personal Dashboard",
+          "icon": "DashboardIcon",
+          "route": "DASHBOARD"
+        },
+        {
+          "title": "Reporting Dashboard",
+          "icon": "AssessmentIcon",
+          "route": "REPORTING_DASHBOARD",
+          "hidden": true
+        },
+        {
+          "title": "Personal Dashboard",
+          "icon": "PaidIcon",
+          "route": "CONTRACTOR_DASHBOARD",
+          "hidden": true
+        },
+        {
+          "title": "Analytics",
+          "icon": "AnalyticsIcon",
+          "route": "PROJECT_ANALYTICS",
+          "hidden": true
+        },
+        {
+          "title": "Projects by Organization",
+          "icon": "ApartmentIcon",
+          "route": "PROJECTS_BY_ORGANIZATION",
+          "permission": "organization.scope_bypass",
+          "roles": ["admin", "super_admin", "super admin", "administrator"]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "labelTree": "Financial Tracking",
+      "icon": "AttachMoneyIcon",
+      "submenus": [
+        {
+          "title": "Payment Certificates",
+          "icon": "DescriptionIcon",
+          "route": "FINANCE_PAYMENT_CERTIFICATES",
+          "permission": "document.read_all"
+        },
+        {
+          "title": "Verify Certificate",
+          "icon": "VerifiedUserIcon",
+          "route": "VERIFY_CERTIFICATE"
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "label": "Projects",
+      "icon": "AssessmentIcon",
+      "submenus": [
+        {
+          "title": "Projects Registry",
+          "icon": "FolderOpenIcon",
+          "route": "PROJECTS"
+        },
+        {
+          "title": "Project Documents",
+          "icon": "DescriptionIcon",
+          "route": "PROJECT_DOCUMENTS_BY_PROJECT",
+          "permissionsAny": ["document.read_all", "document.create"]
+        },
+        {
+          "title": "Project Status",
+          "icon": "UpdateIcon",
+          "route": "PROJECT_STATUS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Project Teams",
+          "icon": "GroupsIcon",
+          "route": "PROJECT_TEAMS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Project Partners",
+          "icon": "HandshakeIcon",
+          "route": "PROJECT_PARTNERS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Project evaluation",
+          "icon": "FactCheckIcon",
+          "route": "PROJECT_EVALUATION",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Reports",
+          "icon": "AssessmentIcon",
+          "route": "REPORTS",
+           "hidden": true
+        },
+        {
+          "title": "Project Dashboards",
+          "icon": "AssessmentIcon",
+          "route": "REPORTING_OVERVIEW",
+          "hidden": true
+        },
+        {
+          "title": "Regional Rpts",
+          "icon": "AssessmentIcon",
+          "route": "REGIONAL_DASHBOARD",
+          "hidden": true
+        },
+        {
+          "title": "Regional Dashboards",
+          "icon": "AssessmentIcon",
+          "route": "REGIONAL_REPORTING",
+          "hidden": true
+        },
+        {
+          "title": "Absorption Report",
+          "icon": "AssessmentIcon",
+          "route": "ABSORPTION_REPORT",
+          "hidden": true
+        },
+        {
+          "title": "Performance Mgmt",
+          "icon": "AssessmentIcon",
+          "route": "PERFORMANCE_MANAGEMENT_REPORT",
+          "hidden": true
+        },
+        {
+          "title": "CAPR Report",
+          "icon": "AssessmentIcon",
+          "route": "CAPR_REPORT",
+          "hidden": true
+        },
+        {
+          "title": "Quarterly Impl.",
+          "icon": "AssessmentIcon",
+          "route": "QUARTERLY_IMPLEMENTATION_REPORT",
+          "hidden": true
+        },
+        {
+          "title": "Project Types",
+          "icon": "CategoryIcon",
+          "route": "PROJECT_TYPES"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "label": "Planning",
+      "icon": "SettingsIcon",
+      "submenus": [
+        {
+          "title": "CIDP",
+          "icon": "AccountTreeIcon",
+          "route": "STRATEGIC_PLANNING"
+        },
+        {
+          "title": "Measurement types",
+          "icon": "StraightenIcon",
+          "to": "/planning/indicators?section=measurement-types"
+        },
+        {
+          "title": "Indicators & KPIs",
+          "icon": "ShowChartIcon",
+          "route": "PLANNING_INDICATORS"
+        },
+        {
+          "title": "Project Activities",
+          "icon": "TaskAltIcon",
+          "route": "PLANNING_PROJECT_ACTIVITIES"
+        },
+        {
+          "title": "Project Risks",
+          "icon": "ReportProblemIcon",
+          "route": "PLANNING_PROJECT_RISKS"
+        },
+        {
+          "title": "Reporting frequency",
+          "icon": "RepeatIcon",
+          "route": "PLANNING_REPORTING_FREQUENCY"
+        },
+        {
+          "title": "Project Activity Links",
+          "icon": "TaskAltIcon",
+          "route": "PROJECT_PLANNING_ACTIVITY_LINKS",
+          "permissionsAny": ["project.read_all", "strategic_plan.read_all"]
+        },
+        {
+          "title": "Project Risk Links",
+          "icon": "ReportProblemIcon",
+          "route": "PROJECT_PLANNING_RISK_LINKS",
+          "permissionsAny": ["project.read_all", "strategic_plan.read_all"]
+        },
+        {
+          "title": "ADP-Budget",
+          "icon": "AttachMoneyIcon",
+          "route": "BUDGET_MANAGEMENT"
+        },
+        {
+          "title": "Approvals & workflows",
+          "icon": "ApprovalIcon",
+          "route": "APPROVAL_LEVELS_MANAGEMENT",
+          "permission": "approval_levels.read",
+          "roles": ["admin"]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Data",
+      "icon": "CloudUploadIcon",
+      "submenus": [
+        {
+          "title": "Import Data",
+          "icon": "CloudUploadIcon",
+          "route": "CENTRAL_IMPORT",
+          "permission": "project.create"
+        },
+        {
+          "title": "Data Import Logs",
+          "icon": "AssessmentIcon",
+          "route": "PROJECTS_UPLOAD_LOG",
+          "roles": ["mda_ict_admin", "super_admin"]
+        }
+      ]
+    },
+    {
+      "id": "procurement",
+      "label": "Procurement",
+      "icon": "AssessmentIcon",
+      "submenus": [
+        {
+          "title": "Project Procurement",
+          "icon": "AssessmentIcon",
+          "route": "PROCUREMENT",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Procured Projects",
+          "icon": "HistoryIcon",
+          "route": "PROCUREMENT_PROCURED_PROJECTS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Procurement stages",
+          "icon": "AssignmentIcon",
+          "route": "PROCUREMENT_STAGES",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Contractor Registry",
+          "icon": "BusinessIcon",
+          "route": "CONTRACTOR_MANAGEMENT",
+          "permissionsAny": ["contractors.read", "admin.access"]
+        },
+        {
+          "title": "Contractor Types",
+          "icon": "CategoryIcon",
+          "route": "CONTRACTOR_TYPES",
+          "permissionsAny": ["contractors.read", "admin.access"]
+        }
+      ]
+    },
+    {
+      "id": "monitoring",
+      "label": "Monitoring",
+      "icon": "SpeedIcon",
+      "submenus": [
+        {
+          "title": "Project Documents",
+          "icon": "DescriptionIcon",
+          "route": "PROJECT_DOCUMENTS_BY_PROJECT",
+          "permissionsAny": ["document.read_all", "document.create"]
+        },
+        {
+          "title": "Project Status",
+          "icon": "UpdateIcon",
+          "route": "PROJECT_STATUS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Project Updates",
+          "icon": "ArticleIcon",
+          "route": "PROJECT_UPDATES",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Project evaluation",
+          "icon": "FactCheckIcon",
+          "route": "PROJECT_EVALUATION",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Stakeholder feedback",
+          "icon": "FeedbackIcon",
+          "route": "PROJECT_FEEDBACK_BY_PROJECT"
+        },
+        {
+          "title": "Checklists & visits",
+          "icon": "ChecklistIcon",
+          "route": "DATA_COLLECTION_TOOLS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "icon": "AssessmentIcon",
+      "submenus": [
+        {
+          "title": "Reports hub",
+          "icon": "HubIcon",
+          "route": "REPORTS_HUB"
+        },
+        {
+          "title": "Report Library",
+          "icon": "MenuBookIcon",
+          "route": "REPORT_LIBRARY"
+        },
+        {
+          "title": "Absorption Report",
+          "icon": "AssessmentIcon",
+          "route": "ABSORPTION_REPORT",
+          "permissionsAny": ["project.read_all", "project.update", "document.read_all"]
+        },
+        {
+          "title": "Budget Justification",
+          "icon": "DescriptionIcon",
+          "route": "BUDGET_JUSTIFICATION_REPORT",
+          "permissionsAny": ["project.read_all", "project.update", "document.read_all"]
+        },
+        {
+          "title": "Pending Bills Report",
+          "icon": "DescriptionIcon",
+          "route": "PENDING_BILLS_REPORT",
+          "permissionsAny": ["project.read_all", "document.read_all", "project.update"]
+        },
+        {
+          "title": "Project Finance Overview",
+          "icon": "AttachMoneyIcon",
+          "route": "PROJECT_FINANCE_OVERVIEW_REPORT",
+          "permissionsAny": ["project.read_all", "project.update", "document.read_all"]
+        },
+        {
+          "title": "Checklists & visits",
+          "icon": "ChecklistIcon",
+          "route": "DATA_COLLECTION_TOOLS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Scheduled reports",
+          "icon": "ScheduleIcon",
+          "route": "SCHEDULED_REPORTS",
+          "permissionsAny": ["project.read_all", "project.update"]
+        },
+        {
+          "title": "Reports Analytics",
+          "icon": "AssessmentIcon",
+          "route": "REPORTS",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "hr",
+      "label": "HR",
+      "icon": "PeopleIcon",
+      "submenus": [
+        {
+          "title": "Employees",
+          "icon": "PeopleIcon",
+          "route": "HR_EMPLOYEES",
+          "permission": "hr.access",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Personnel actions",
+          "icon": "WorkHistoryIcon",
+          "route": "HR_PERSONNEL",
+          "permission": "hr.access",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Job groups",
+          "icon": "GroupsIcon",
+          "route": "HR_JOB_GROUPS",
+          "permission": "hr.access",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Leave types",
+          "icon": "EventNoteIcon",
+          "route": "HR_LEAVE_TYPES",
+          "permission": "hr.access",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Public holidays",
+          "icon": "CelebrationIcon",
+          "route": "HR_PUBLIC_HOLIDAYS",
+          "permission": "hr.access",
+          "roles": ["admin"]
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "label": "Public",
+      "icon": "PublicIcon",
+      "adminOnly": true,
+      "submenus": [
+        {
+          "title": "Public Approval",
+          "icon": "ApprovalIcon",
+          "route": "PUBLIC_APPROVAL",
+          "permission": "public_content.approve",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Feedback Review",
+          "icon": "GavelIcon",
+          "route": "PUBLIC_FEEDBACK_MODERATION",
+          "permission": "public_content.approve",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Citizen feedback",
+          "icon": "FeedbackIcon",
+          "route": "FEEDBACK_MANAGEMENT",
+          "permission": "feedback.respond",
+          "roles": ["admin"]
+        },
+        {
+          "title": "County Projects",
+          "icon": "AssignmentIcon",
+          "route": "COUNTY_PROPOSED_PROJECTS",
+          "permission": "county_proposed_projects.read",
+          "roles": ["admin"],
+          "hidden": true
+        },
+        {
+          "title": "Announcements",
+          "icon": "AnnouncementIcon",
+          "route": "PROJECT_ANNOUNCEMENTS",
+          "permission": "project_announcements.read",
+          "roles": ["admin"],
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "label": "Admin",
+      "labelTree": "Settings",
+      "icon": "GroupIcon",
+      "adminOnly": true,
+      "submenus": [
+        {
+          "title": "Admin",
+          "icon": "AdminPanelSettingsIcon",
+          "route": "ADMIN",
+          "hidden": true
+        },
+        {
+          "title": "User management",
+          "icon": "PeopleIcon",
+          "route": "USER_MANAGEMENT"
+        },
+        {
+          "title": "Audit trail",
+          "icon": "HistoryIcon",
+          "route": "AUDIT_TRAIL"
+        },
+        {
+          "title": "Workflow mgmt",
+          "icon": "AccountTreeIcon",
+          "route": "WORKFLOW_MANAGEMENT",
+          "permission": "project_workflow.read",
+          "roles": ["admin"],
+          "hidden": true
+        },
+        {
+          "title": "Approval levels",
+          "icon": "ApprovalIcon",
+          "route": "APPROVAL_LEVELS_MANAGEMENT",
+          "permission": "approval_levels.read",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Metadata mgmt",
+          "icon": "StorageIcon",
+          "route": "METADATA_MANAGEMENT"
+        },
+        {
+          "title": "Contractor mgmt",
+          "icon": "BusinessIcon",
+          "route": "CONTRACTOR_MANAGEMENT",
+          "hidden": true
+        },
+        {
+          "title": "Job Categories",
+          "icon": "WorkIcon",
+          "route": "JOB_CATEGORIES",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Sectors",
+          "icon": "CategoryIcon",
+          "route": "SECTORS",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Wards",
+          "icon": "LocationOnIcon",
+          "route": "KENYA_WARDS",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Agencies",
+          "icon": "BusinessIcon",
+          "route": "AGENCIES",
+          "roles": ["admin"]
+        },
+        {
+          "title": "Ministries",
+          "icon": "ApartmentIcon",
+          "route": "MINISTRIES_MANAGEMENT",
+          "roles": ["admin"]
+        }
+      ]
+    }
+  ]
+}
+

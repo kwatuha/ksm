@@ -1,0 +1,25 @@
+Kisumu copy — dev ports (each value is Kemri’s port + 100, so stacks can run side by side)
+========================================================================================
+  Nginx entry URL:     http://localhost:8284          (Kemri 8184 + 100; Machakos uses 8084)
+  API (host network): 3202                           (Kemri 3102 + 100; Machakos uses 3002)
+  Frontend (host):    5378 -> container 5173       (Kemri 5278 + 100)
+  Public dashboard:   5379 -> container 5173       (Kemri 5279 + 100)
+
+Database
+--------
+  Name: kisumu_db (clone of Machakos source DB revised_gov_from_remote).
+  Dump: backups/revised_gov_from_remote.dump
+  One-shot (needs PostgreSQL superuser once):
+    export PGPASSWORD='<gov_local_user password>'
+    ./scripts/bootstrap-kisumu-db.sh
+
+  Or manually:
+    sudo -u postgres psql -c "CREATE DATABASE kisumu_db OWNER gov_local_user ENCODING 'UTF8' TEMPLATE template0;"
+    export PGPASSWORD='...'
+    pg_restore -h 127.0.0.1 -U gov_local_user -d kisumu_db --no-acl --no-owner backups/revised_gov_from_remote.dump
+
+Docker (from this directory)
+----------------------------
+  docker compose up -d
+
+County label: api/.env and frontend use "County Government of Kisumu" (adjust as needed).
